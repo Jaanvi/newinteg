@@ -8,7 +8,7 @@ import java.util.Date;
 public class JwtUtil {
 
     private static final String SECRET =
-            "mysecretmysecretmysecretmysecret";
+"abcdefghijklmnopqrstuvwxyz1234567890abcdefgh";
 
     public String generateToken(String email){
 
